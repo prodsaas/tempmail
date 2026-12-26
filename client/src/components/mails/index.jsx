@@ -145,7 +145,7 @@ const Mails = () => {
                             </span>
                             <hr />
                             {mail.html ? (
-                                <div dangerouslySetInnerHTML={{ __html: mail.html }} />
+                                <iframe srcDoc={mail.html} sandbox="" />
                             ) : (
                                 <div style={{ whiteSpace: "pre-wrap" }}>{mail.text}</div>
                             )}
